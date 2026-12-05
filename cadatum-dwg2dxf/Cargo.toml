@@ -1,0 +1,11 @@
+[package]
+name = "cadatum-dwg2dxf"
+version = "0.1.0"
+edition = "2021"
+authors = ["Cadatum"]
+description = "Converts one DWG drawing to an R2018 ASCII DXF with cadatum-dwg."
+license = "MPL-2.0"
+publish = false
+
+[dependencies]
+cadatum-dwg = { path = "../cadatum-dwg" }

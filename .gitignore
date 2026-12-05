@@ -1,0 +1,21 @@
+# Rust build outputs
+/target/
+target/
+
+# Local environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor & OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Local test outputs
+*.dxf.tmp
